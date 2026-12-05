@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá! Eu sou Cauê 👋
 
-<!--
-**Caubad69/Caubad69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Tecnologia da Informação
 
-Here are some ideas to get you started:
+💻 Atualmente estudando:
+- C e lógica de programação
+- Python
+- Redes de computadores
+- Linux
+- Fundamentos de Cibersegurança
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Objetivos:
+- Desenvolver projetos práticos
+- Conquistar minha primeira oportunidade profissional em TI
+- Evoluir em infraestrutura e segurança da informação
+
+🛠️ Tecnologias em aprendizado:
+
+C | Python | Git | GitHub | Linux | Redes
+
+📍 São Paulo, Brasil
